@@ -20,11 +20,12 @@ I am passionate about building reliable, explainable and intelligent AI systems 
 
 | Project | Description |
 |---|---|
-| FairTrust-RAG | Risk-controlled and explainable RAG framework |
-| ForesightAgent | Predictive failure detection and recovery for AI agents |
-| Universal Vision Studio | Multi-model computer vision platform |
-| Edge IoT Threat Detection | Machine learning-based network security |
-| Neuroplastic AI | Adaptive learning in spiking neural networks |
+| [FairTrust-RAG](https://github.com/Mah-Sujit/Fairtrust-Rag) | Risk-controlled and explainable RAG framework |
+| [ForesightAgent](https://github.com/Mah-Sujit/FPR-LH-agent) | Predictive failure detection and adaptive recovery for AI agents |
+| [Universal Vision Studio](https://github.com/Mah-Sujit/universal-vision-studio) | End-to-end multi-model computer vision platform |
+| [Edge IoT Threat Detection](https://github.com/Mah-Sujit/IOT-THREAT-DETECTION-USINGEDGE-AI-ON-RASPBERRY-PI) | Edge AI-powered IoT threat detection using Raspberry Pi |
+| Neuroplastic AI | Adaptive learning in spiking neural networks — research project |
+
 
 ## 🛠️ Technical Skills
 
@@ -66,9 +67,6 @@ I am passionate about building reliable, explainable and intelligent AI systems 
 BSc (Hons) Computing Systems — Second Class Honours, Upper Division (2:1)
 
 2023–2026
-
-## 🌐 Connect With Me
-
 
 ## 🌐 Connect With Me
 
