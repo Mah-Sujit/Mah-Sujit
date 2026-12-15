@@ -1,16 +1,80 @@
-## Hi there 👋
 
-<!--
-**Mah-Sujit/Mah-Sujit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Suzu 👋
 
-Here are some ideas to get you started:
+### AI & Machine Learning | Software Engineering | Independent Research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 London, United Kingdom
+
+## 👨‍💻 About Me
+
+I am a BSc (Hons) Computing Systems graduate from Ulster University with experience in software development, artificial intelligence and machine learning.
+
+I am passionate about building reliable, explainable and intelligent AI systems that solve real-world problems.
+
+- 🔭 Currently exploring Agentic AI and AI reliability
+- 🌱 Interested in responsible AI and continual learning
+- 💼 Open to graduate and junior engineering opportunities
+- ⚡ Passionate about research and software development
+
+## 🔬 Featured Projects
+
+| Project | Description |
+|---|---|
+| FairTrust-RAG | Risk-controlled and explainable RAG framework |
+| ForesightAgent | Predictive failure detection and recovery for AI agents |
+| Universal Vision Studio | Multi-model computer vision platform |
+| Edge IoT Threat Detection | Machine learning-based network security |
+| Neuroplastic AI | Adaptive learning in spiking neural networks |
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+### Artificial Intelligence & Machine Learning
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### Backend & Databases
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Developer Tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 🧠 Research Interests
+
+- Agentic Artificial Intelligence
+- Large Language Models and RAG
+- Explainable and Responsible AI
+- AI Safety and Reliability
+- Computer Vision
+- Bio-inspired Artificial Intelligence
+
+## 🎓 Education
+
+**Ulster University, United Kingdom**
+
+BSc (Hons) Computing Systems — Second Class Honours, Upper Division (2:1)
+
+2023–2026
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://www.linkedin.com/in/mahatosujit0926/)
+
+[![Portfolio](https://sujit-kumar-mahato.vercel.app)
+
+[![Email](mailto:sujitmahato980082@gmail.com)
+
+---
+
+*Building intelligent systems with reliability, responsibility and real-world impact.*
